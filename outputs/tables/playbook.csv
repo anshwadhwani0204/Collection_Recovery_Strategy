@@ -1,0 +1,4 @@
+tier,accounts,avg_balance,total_balance,predicted_settle_rate,actual_settle_rate,channel,offer
+1 - Work now (top 20%),18729,18737.88441454429,350941837.2,0.11643081750221289,0.1643974584868386,"Agent call within 30 days of write-off, then SMS/email",Settle at 45-55% of balance; flexible plan length
+2 - Digital offer (next 30%),28094,13159.542259913149,369704180.25,0.07414230208171262,0.14508435964974728,Automated SMS + email with self-serve payment link,Settle at 45-55% of balance; flexible plan length
+3 - Sell (bottom 50%),46823,6982.884651773701,326959608.05,0.05577025276237533,0.12261068278410182,No outreach; include in next debt sale,None (sale brings ~14 cents per $)

@@ -1,0 +1,3 @@
+test,design,metric,baseline,target,accounts_per_arm,monthly_volume,break_even,months_to_fill
+A: Proactive outreach vs today's process,Split the top-20% queue 50/50 at random; hold-out group follows today's process,Settlement rate within 6 months,0.1643974584868386,0.20549682310854825,1397,1248.6000000000001,Outreach pays for itself above a 4% lift,2.237706230978696
+B: 45% offer floor vs today's pricing,Randomly assign each borrower who asks to settle to floor / no floor,Cents collected per $ owed (includes borrowers who refuse the offer),0.35264626930043974,0.38264626930043977,669,1355.3333333333333,75%+ of borrowers must still accept the offer,0.9872110181997049

@@ -1,0 +1,7 @@
+lever,scenario,assumption,gross_gain,cost,net_gain_per_year
+A: Work the model's top 20% before selling,cautious,outreach lifts settlement rate by 10%,1078473.4416152823,449496.0,628977.4416152823
+A: Work the model's top 20% before selling,base,outreach lifts settlement rate by 25%,2696183.604038206,449496.0,2246687.604038206
+A: Work the model's top 20% before selling,optimistic,outreach lifts settlement rate by 50%,5392367.208076412,449496.0,4942871.208076412
+B: Floor settlement offers at 45% of balance,cautious,80% of borrowers still accept the higher offer,294257.170915338,0.0,294257.170915338
+B: Floor settlement offers at 45% of balance,base,90% of borrowers still accept the higher offer,904732.8978618642,0.0,904732.8978618642
+B: Floor settlement offers at 45% of balance,optimistic,100% of borrowers still accept the higher offer,1515208.6248083902,0.0,1515208.6248083902

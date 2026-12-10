@@ -1,0 +1,2 @@
+queue_accounts_per_year,queue_settle_rate,queue_avg_balance,settle_recovery_rate,sale_recovery_rate,cost_per_account,breakeven_lift,low_offer_deals_per_year,low_offer_balance_per_year,cents_today_on_low_offers,cents_gap_low_vs_mid,breakeven_accept
+14983.2,0.1643974584868386,18737.884414544293,0.3699898486338588,0.1363272388007303,30.0,0.04167891230837988,2655,21216573.66,0.35264626930043974,0.07141627338560519,0.7517987107551103
